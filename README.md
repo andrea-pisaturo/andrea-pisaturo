@@ -72,21 +72,21 @@ Permissioned blockchain prototype for multi-authority document governance, acces
 
 Technologies: Solidity, Hardhat, Hyperledger Besu, QBFT, TypeScript, IPFS/Helia, Express.
 
-🔗 [Repository](https://github.com/andry800/multi-authority-document-governance)
+🔗 [Repository](https://github.com/andrea-pisaturo/multi-authority-document-governance)
 
 ### PriceAid
 iOS application for receipt scanning, automatic OCR-based information extraction and purchase statistics.
 
 Technologies: Swift, SwiftUI, Vision, SwiftData, Swift Charts.
 
-🔗 [Repository](https://github.com/andry800/PriceAid)
+🔗 [Repository](https://github.com/andrea-pisaturo/PriceAid)
 
 ### Adversarial attacks on Inception Resnet V1 model pretrained on VGGFace2
 Security evaluation of a VGGFace2-based face recognition system against white-box adversarial attacks (FGSM, BIM, PGD, DeepFool, Carlini-Wagner). The project includes Security Evaluation Curves, transferability analysis between models, preprocessing defenses and a Laplacian-CNN adversarial detector.
 
 Technologies: Python, PyTorch, Adversarial Robustness Toolbox, facenet-pytorch, VGGFace2, ResNet50, pandas, Matplotlib.
 
-🔗 [Repository](https://github.com/andry800/adversarial-face-recognition-security)
+🔗 [Repository](https://github.com/andrea-pisaturo/adversarial-face-recognition-security)
 
 ---
 
